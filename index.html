@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de Privacidade do Livfolio / Livfolio Privacy Policy">
+  <meta name="robots" content="index,follow">
+  <title>Livfolio — Política de Privacidade</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f6f3f8;
+      --surface: #ffffff;
+      --text: #211a27;
+      --secondary: #675e6e;
+      --primary: #76579d;
+      --primary-soft: #eee6f7;
+      --border: #dfd6e7;
+      --shadow: 0 14px 38px rgba(49, 16, 79, 0.09);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #100f16;
+        --surface: #1b1923;
+        --text: #f8f4fc;
+        --secondary: #c4bbc9;
+        --primary: #b294df;
+        --primary-soft: #30263f;
+        --border: #3b3547;
+        --shadow: 0 14px 38px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+
+    .container {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 54px;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      font-size: 0.84rem;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      color: var(--primary);
+    }
+
+    .language-switch {
+      display: inline-flex;
+      gap: 6px;
+      padding: 5px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      box-shadow: var(--shadow);
+    }
+
+    .language-switch button {
+      min-height: 38px;
+      padding: 0 14px;
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--secondary);
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .language-switch button[aria-selected="true"] {
+      background: var(--primary);
+      color: white;
+    }
+
+    .hero {
+      padding: 26px;
+      background: linear-gradient(135deg, #260b3d, #4e2670);
+      color: white;
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero h1 {
+      margin: 0;
+      color: white;
+      font-size: clamp(1.7rem, 5vw, 2.55rem);
+      line-height: 1.15;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 10px 0 0;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .policy {
+      margin-top: 18px;
+      padding: clamp(20px, 4vw, 40px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    article[hidden] {
+      display: none;
+    }
+
+    article > h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.65rem, 4vw, 2.25rem);
+      line-height: 1.2;
+    }
+
+    h2 {
+      margin: 34px 0 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 1.28rem;
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 1.05rem;
+    }
+
+    p {
+      margin: 12px 0 0;
+      color: var(--secondary);
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 24px;
+      color: var(--secondary);
+    }
+
+    li + li {
+      margin-top: 7px;
+    }
+
+    .metadata {
+      display: inline-block;
+      margin: 7px 8px 0 0;
+      padding: 7px 11px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-radius: 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    a {
+      color: var(--primary);
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      padding: 22px 4px 0;
+      color: var(--secondary);
+      font-size: 0.82rem;
+      text-align: center;
+    }
+
+    @media (max-width: 540px) {
+      .top {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero {
+        padding: 22px;
+      }
+
+      .language-switch {
+        width: 100%;
+      }
+
+      .language-switch button {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="top">
+      <div class="brand">LIVFOLIO</div>
+
+      <div class="language-switch" role="tablist" aria-label="Idioma / Language">
+        <button id="button-pt" type="button" role="tab" aria-controls="policy-pt"
+          aria-selected="true" data-language="pt-BR">Português</button>
+        <button id="button-en" type="button" role="tab" aria-controls="policy-en"
+          aria-selected="false" data-language="en-US">English</button>
+      </div>
+    </div>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Política de Privacidade</h1>
+      <p id="hero-description">
+        Saiba como o Livfolio trata dados, permissões, backups e serviços externos.
+      </p>
+    </section>
+
+    <section class="policy">
+      <article id="policy-pt" lang="pt-BR">
+<h1>Política de Privacidade do Livfolio</h1>
+<p class="metadata"><strong>Última atualização: 1º de agosto de 2026</strong></p>
+<p>Esta Política de Privacidade explica como o aplicativo <strong>Livfolio</strong> trata informações quando você organiza sua biblioteca, acompanha leituras, utiliza recursos opcionais de backup, pesquisa livros, compartilha conteúdos ou entra em contato com o suporte.</p>
+<p>O Livfolio é desenvolvido e mantido por <strong>Lucas Lessa</strong>, sob o nome de desenvolvedor <strong>Livfolio</strong>.</p>
+<p><strong>Contato de privacidade e suporte:</strong> <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a></p>
+<h2>1. A quem esta política se aplica</h2>
+<p>Esta política se aplica ao aplicativo Livfolio para Android e aos recursos relacionados disponibilizados pelo desenvolvedor.</p>
+<p>O Livfolio será lançado inicialmente no Brasil e nos Estados Unidos. O aplicativo poderá ser disponibilizado posteriormente em outros territórios após avaliação das exigências legais, técnicas, monetárias e de suporte aplicáveis.</p>
+<h2>2. Resumo do funcionamento dos dados</h2>
+<p>O Livfolio foi projetado para funcionar principalmente de forma local:</p>
+<ul>
+<li>sua biblioteca e suas preferências ficam normalmente armazenadas no seu próprio aparelho;</li>
+<li>o Livfolio não exige a criação de uma conta própria;</li>
+<li>o Livfolio não possui publicidade;</li>
+<li>o Livfolio não utiliza ferramentas próprias de análise comportamental ou rastreamento publicitário;</li>
+<li>o Livfolio não vende informações pessoais;</li>
+<li>nenhum conteúdo é publicado automaticamente.</li>
+</ul>
+<p>Determinadas informações podem sair do aparelho somente quando você utiliza recursos específicos, como pesquisa de livros, capas externas, Google Drive, exportações, compartilhamento, suporte ou assinatura Premium.</p>
+<h2>3. Informações armazenadas localmente</h2>
+<p>O Livfolio pode armazenar no aparelho as informações que você cadastrar ou gerar durante o uso, incluindo:</p>
+<h3>3.1. Biblioteca e livros</h3>
+<ul>
+<li>título, autor, editora, ano, ISBN e quantidade de páginas;</li>
+<li>formato do livro, como físico, e-book ou audiolivro;</li>
+<li>narrador e duração de audiolivros;</li>
+<li>gêneros, categorias, séries, volumes e estantes;</li>
+<li>capa obtida da internet, escolhida da galeria ou fotografada;</li>
+<li>favoritos, prioridade e outras opções de organização;</li>
+<li>data de criação e atualização dos registros.</li>
+</ul>
+<h3>3.2. Leitura e progresso</h3>
+<ul>
+<li>status de leitura;</li>
+<li>página atual ou tempo ouvido;</li>
+<li>datas de início e conclusão;</li>
+<li>histórico de progresso;</li>
+<li>avaliações, notas e opiniões;</li>
+<li>indicação de que o usuário leria novamente;</li>
+<li>metas de livros, páginas e audiolivros;</li>
+<li>calendário e sequência de atividade, quando disponíveis.</li>
+</ul>
+<h3>3.3. Diário de leitura</h3>
+<ul>
+<li>citações;</li>
+<li>anotações;</li>
+<li>resumos;</li>
+<li>spoilers;</li>
+<li>comentários;</li>
+<li>página, capítulo e data relacionados à entrada;</li>
+<li>indicação de entrada privada.</li>
+</ul>
+<p>A marca <strong>“Privado”</strong> é uma opção de organização e de proteção contra inclusão automática em determinados compartilhamentos. Ela <strong>não representa criptografia</strong> nem cria uma área protegida por senha. Entradas privadas continuam armazenadas no aparelho e podem ser incluídas em backups completos.</p>
+<h3>3.4. Empréstimos</h3>
+<ul>
+<li>indicação de livro emprestado ou pego emprestado;</li>
+<li>nome da pessoa relacionada;</li>
+<li>datas de empréstimo, previsão e devolução;</li>
+<li>observações e histórico do empréstimo.</li>
+</ul>
+<h3>3.5. Aquisição e valores</h3>
+<ul>
+<li>forma, local e data de aquisição;</li>
+<li>pessoa ou instituição relacionada;</li>
+<li>observações de aquisição;</li>
+<li>preço pago e moeda;</li>
+<li>valor estimado e moeda;</li>
+<li>referências de preço consultadas pelo usuário.</li>
+</ul>
+<p>Os valores são registros pessoais da coleção. O Livfolio não presta consultoria financeira, não garante valor de mercado e não realiza conversão cambial automática. Valores em BRL e USD permanecem separados.</p>
+<h3>3.6. Lista de desejos</h3>
+<ul>
+<li>livros desejados;</li>
+<li>prioridade;</li>
+<li>loja ou local;</li>
+<li>preço atual e preço desejado;</li>
+<li>observações;</li>
+<li>capa e demais metadados cadastrados.</li>
+</ul>
+<h3>3.7. Perfil e preferências</h3>
+<ul>
+<li>nome de perfil;</li>
+<li>foto de perfil ou iniciais;</li>
+<li>idioma;</li>
+<li>moeda padrão associada ao idioma;</li>
+<li>tema, aparência, cores e preferências de exibição;</li>
+<li>preferências de backup;</li>
+<li>status de recursos Premium;</li>
+<li>configurações internas necessárias ao funcionamento.</li>
+</ul>
+<h2>4. Câmera, fotos, mídia e arquivos</h2>
+<p>O Livfolio pode solicitar permissões somente quando você inicia uma função que precisa delas.</p>
+<h3>4.1. Câmera</h3>
+<p>A câmera pode ser usada para:</p>
+<ul>
+<li>escanear códigos ISBN;</li>
+<li>fotografar capas de livros;</li>
+<li>fotografar a imagem de perfil.</li>
+</ul>
+<p>As imagens e códigos são processados conforme a função escolhida. O Livfolio não utiliza a câmera em segundo plano.</p>
+<h3>4.2. Galeria e fotos</h3>
+<p>Quando você escolhe uma imagem da galeria, o Livfolio recebe acesso ao item selecionado para utilizá-lo como capa ou foto de perfil.</p>
+<h3>4.3. Arquivos e documentos</h3>
+<p>Quando você importa ou exporta backups ou planilhas CSV, o Android permite que você escolha manualmente o arquivo ou o local de destino.</p>
+<p>O Livfolio não examina automaticamente outros documentos do aparelho fora da seleção realizada pelo usuário.</p>
+<h2>5. Conta Google e Google Drive</h2>
+<p>O Google Drive é um recurso opcional, associado ao Livfolio Premium quando disponível.</p>
+<h3>5.1. Dados da Conta Google</h3>
+<p>Ao conectar uma Conta Google, o Livfolio pode acessar informações básicas disponibilizadas pelo fluxo de autenticação, como:</p>
+<ul>
+<li>identificador da conta;</li>
+<li>nome;</li>
+<li>endereço de e-mail;</li>
+<li>foto da conta;</li>
+<li>token temporário de autorização.</li>
+</ul>
+<p>Essas informações são usadas para identificar a conta conectada, apresentar o estado da conexão e autorizar operações de backup.</p>
+<p>A senha da Conta Google não é recebida pelo Livfolio.</p>
+<h3>5.2. Escopo de acesso ao Drive</h3>
+<p>O Livfolio solicita acesso à pasta de dados específica do próprio aplicativo no Google Drive. Esse acesso não concede permissão geral para ler documentos, fotos ou outros arquivos pessoais do usuário armazenados no Drive.</p>
+<p>A pasta de dados do aplicativo é uma área oculta e separada, destinada aos arquivos criados pelo próprio Livfolio.</p>
+<h3>5.3. Conteúdo dos backups</h3>
+<p>Um backup completo pode conter:</p>
+<ul>
+<li>biblioteca e metadados dos livros;</li>
+<li>capas e fotos locais;</li>
+<li>progresso e histórico de leitura;</li>
+<li>avaliações e opiniões;</li>
+<li>diário, inclusive entradas marcadas como privadas;</li>
+<li>empréstimos;</li>
+<li>lista de desejos;</li>
+<li>séries, estantes e filtros salvos;</li>
+<li>metas;</li>
+<li>preços, valores e informações de aquisição;</li>
+<li>perfil;</li>
+<li>preferências de idioma e aparência;</li>
+<li>demais configurações necessárias para restaurar o aplicativo.</li>
+</ul>
+<p>Antes de ativar ou criar um backup, o usuário deve considerar que o arquivo poderá conter informações pessoais, nomes de terceiros, observações privadas e valores financeiros.</p>
+<h3>5.4. Proteção e retenção dos backups</h3>
+<p>Os backups são transmitidos ao Google Drive por conexão segura e armazenados na infraestrutura do Google.</p>
+<p>Os arquivos de backup são compactados, mas o Livfolio não aplica uma camada própria adicional de criptografia com senha. A segurança da Conta Google e do dispositivo continua sendo importante.</p>
+<p>O Livfolio pode manter até cinco cópias automáticas mais recentes. Backups manuais podem permanecer na conta até que sejam excluídos.</p>
+<p>Desconectar a Conta Google do aplicativo interrompe o acesso e os novos backups, mas não significa necessariamente que cópias já armazenadas serão excluídas. A exclusão dos dados do aplicativo no Drive deve ser realizada pelas ferramentas disponibilizadas pela Conta Google ou pelo Google Drive.</p>
+<h2>6. Pesquisa de livros e informações externas</h2>
+<p>Quando você pesquisa um livro, escaneia um ISBN ou solicita uma referência de preço, o Livfolio pode enviar aos serviços de catálogo:</p>
+<ul>
+<li>título;</li>
+<li>autor;</li>
+<li>ISBN;</li>
+<li>idioma preferido;</li>
+<li>termos necessários à busca de uma capa ou edição.</li>
+</ul>
+<p>O Livfolio utiliza ou poderá utilizar:</p>
+<ul>
+<li>Google Books;</li>
+<li>Open Library;</li>
+<li>serviços de capas relacionados aos catálogos consultados.</li>
+</ul>
+<p>Esses serviços podem receber informações técnicas normais da conexão, como endereço IP, data, horário, tipo de dispositivo e dados da requisição, de acordo com as políticas próprias de cada fornecedor.</p>
+<p>O Livfolio não envia a biblioteca completa, o diário, os empréstimos, o perfil ou os valores pessoais como parte das consultas comuns de catálogo.</p>
+<h2>7. Capas e imagens externas</h2>
+<p>Uma capa pode permanecer associada a um endereço de imagem da internet.</p>
+<p>Quando essa imagem é exibida, o aparelho pode se conectar diretamente ao servidor que hospeda a imagem. Esse servidor poderá receber informações técnicas normais da conexão.</p>
+<p>O Livfolio não controla a disponibilidade, as práticas de privacidade ou o conteúdo de servidores externos de imagens.</p>
+<h2>8. Compartilhamento</h2>
+<p>O Livfolio pode criar textos ou imagens para compartilhamento somente após ação expressa do usuário.</p>
+<p>Dependendo das opções escolhidas, o conteúdo compartilhado pode incluir:</p>
+<ul>
+<li>título e autor;</li>
+<li>formato e status;</li>
+<li>progresso;</li>
+<li>avaliação e opinião;</li>
+<li>valores estimados;</li>
+<li>preços da lista de desejos;</li>
+<li>lojas ou locais;</li>
+<li>estatísticas e totais da biblioteca.</li>
+</ul>
+<p>O aplicativo abre o menu de compartilhamento do Android para que você escolha o aplicativo e o destinatário.</p>
+<p>Nada é publicado automaticamente. Depois que o conteúdo é entregue ao aplicativo ou destinatário escolhido, o tratamento passa a depender também das práticas desse terceiro.</p>
+<h2>9. Importação, exportação e backups locais</h2>
+<p>O Livfolio permite exportar ou importar arquivos conforme a escolha do usuário.</p>
+<p>Esses arquivos podem conter dados pessoais, observações, nomes de terceiros, histórico de leitura e valores financeiros.</p>
+<p>A pessoa que exporta um arquivo é responsável por:</p>
+<ul>
+<li>escolher um local seguro;</li>
+<li>proteger o arquivo;</li>
+<li>verificar o destinatário antes de compartilhar;</li>
+<li>excluir cópias desnecessárias.</li>
+</ul>
+<p>Capas armazenadas somente em caminhos privados locais não são incluídas como simples endereços locais em planilhas CSV. Backups completos podem incluir as imagens para permitir a restauração.</p>
+<h2>10. Assinaturas Premium e Google Play</h2>
+<p>Quando assinaturas Premium estiverem disponíveis, as compras serão processadas pelo sistema de faturamento da Google Play.</p>
+<p>O Google poderá tratar informações de pagamento, conta, transação, impostos, prevenção a fraude e assinatura conforme suas próprias políticas.</p>
+<p>O Livfolio poderá receber informações necessárias para liberar e manter os benefícios Premium, como:</p>
+<ul>
+<li>produto ou plano adquirido;</li>
+<li>estado da compra;</li>
+<li>período e estado da assinatura;</li>
+<li>identificador ou token de compra;</li>
+<li>informações necessárias para restaurar a assinatura.</li>
+</ul>
+<p>O Livfolio não recebe o número completo do cartão utilizado no Google Play.</p>
+<p>Preços, moeda, renovação, cancelamento, período de teste e demais condições serão exibidos pelo Google Play ou pelo fluxo de compra antes da confirmação.</p>
+<p>Esta seção deverá ser revisada caso o Livfolio passe a utilizar outro fornecedor técnico para gerenciar assinaturas.</p>
+<h2>11. Contato com o suporte</h2>
+<p>Quando você envia uma mensagem para o suporte, podemos receber:</p>
+<ul>
+<li>endereço de e-mail;</li>
+<li>nome informado pelo remetente;</li>
+<li>assunto e conteúdo da mensagem;</li>
+<li>anexos enviados voluntariamente;</li>
+<li>informações técnicas incluídas pelo usuário.</li>
+</ul>
+<p>Esses dados são usados para responder a dúvidas, receber sugestões, investigar falhas e prestar suporte.</p>
+<p>O Livfolio não anexa automaticamente sua biblioteca, diário, perfil, backup ou valores às mensagens de suporte.</p>
+<p>Evite enviar informações desnecessárias ou dados de terceiros.</p>
+<h2>12. Finalidades do tratamento</h2>
+<p>As informações são tratadas para:</p>
+<ul>
+<li>fornecer as funções solicitadas pelo usuário;</li>
+<li>armazenar e organizar a biblioteca;</li>
+<li>acompanhar leitura, progresso, metas e estatísticas;</li>
+<li>restaurar informações por meio de backups;</li>
+<li>pesquisar livros, capas e referências;</li>
+<li>gerar arquivos e conteúdos solicitados;</li>
+<li>habilitar e restaurar recursos Premium;</li>
+<li>responder a solicitações de suporte;</li>
+<li>prevenir erros, fraude e uso indevido;</li>
+<li>cumprir obrigações legais e regulatórias aplicáveis;</li>
+<li>proteger direitos do usuário e do desenvolvedor.</li>
+</ul>
+<h2>13. Bases legais</h2>
+<p>Quando a legislação brasileira for aplicável, o tratamento poderá se basear, conforme o caso, em:</p>
+<ul>
+<li>execução das funções e serviços solicitados pelo usuário;</li>
+<li>consentimento para permissões e integrações opcionais;</li>
+<li>cumprimento de obrigação legal ou regulatória;</li>
+<li>exercício regular de direitos;</li>
+<li>legítimo interesse limitado à segurança, prevenção a fraude e funcionamento adequado, respeitados os direitos e expectativas do usuário.</li>
+</ul>
+<p>O usuário pode negar permissões opcionais. Nesse caso, apenas a função dependente da permissão poderá ficar indisponível.</p>
+<h2>14. Compartilhamento com terceiros</h2>
+<p>O Livfolio não vende dados pessoais.</p>
+<p>Informações podem ser disponibilizadas aos seguintes terceiros somente quando necessário à função utilizada:</p>
+<ul>
+<li>Google, para autenticação, Google Drive, Google Books, Google Play e faturamento;</li>
+<li>Open Library e serviços relacionados, para pesquisa de livros e capas;</li>
+<li>servidor que hospeda uma imagem externa;</li>
+<li>aplicativo escolhido pelo usuário no menu de compartilhamento;</li>
+<li>provedor de arquivo ou armazenamento escolhido na importação e exportação;</li>
+<li>provedor de e-mail utilizado pelo usuário e pelo suporte;</li>
+<li>autoridades públicas, quando houver obrigação legal válida.</li>
+</ul>
+<p>Cada terceiro trata informações conforme seus próprios termos e políticas.</p>
+<h2>15. Transferências internacionais</h2>
+<p>Google, Open Library, servidores de imagens, provedores de e-mail e outros serviços escolhidos pelo usuário podem processar informações em países diferentes daquele em que o usuário se encontra.</p>
+<p>Quando aplicável, o tratamento observará os mecanismos e salvaguardas exigidos pela legislação de proteção de dados.</p>
+<h2>16. Retenção e exclusão</h2>
+<h3>16.1. Dados locais</h3>
+<p>Os dados locais permanecem no aparelho enquanto:</p>
+<ul>
+<li>o registro não for excluído pelo usuário;</li>
+<li>os dados do aplicativo não forem apagados;</li>
+<li>o aplicativo não for desinstalado;</li>
+<li>o armazenamento não for removido pelo sistema ou pelo próprio usuário.</li>
+</ul>
+<p>A desinstalação ou limpeza dos dados pode eliminar informações que não tenham sido exportadas ou incluídas em backup.</p>
+<h3>16.2. Arquivos exportados</h3>
+<p>Arquivos exportados permanecem no local escolhido pelo usuário até que sejam removidos manualmente ou pelo serviço de armazenamento utilizado.</p>
+<h3>16.3. Google Drive</h3>
+<p>Backups no Google Drive permanecem sujeitos às configurações da Conta Google, à exclusão feita pelo usuário e às regras de retenção do Google.</p>
+<p>Desconectar a conta do Livfolio não apaga automaticamente todas as cópias já armazenadas.</p>
+<h3>16.4. Suporte</h3>
+<p>Mensagens de suporte podem ser mantidas pelo período necessário para responder, acompanhar o atendimento, prevenir abuso e cumprir obrigações legais. Podem ser excluídas quando deixarem de ser necessárias, ressalvadas hipóteses de conservação autorizadas por lei.</p>
+<h3>16.5. Compras</h3>
+<p>Informações relacionadas a compras e assinaturas podem ser conservadas pelo Google e, quando necessário, pelo desenvolvedor, conforme exigências de operação, segurança, prevenção a fraude, contabilidade e legislação aplicável.</p>
+<h2>17. Segurança</h2>
+<p>O Livfolio adota medidas compatíveis com a natureza do aplicativo, incluindo:</p>
+<ul>
+<li>armazenamento de arquivos do aplicativo em áreas destinadas aos dados do próprio app;</li>
+<li>uso de conexões HTTPS para serviços externos compatíveis;</li>
+<li>acesso limitado do Google Drive à pasta específica do aplicativo;</li>
+<li>validação de arquivos, caminhos, tipos e tamanhos em operações de restauração;</li>
+<li>limpeza de arquivos temporários utilizados em compartilhamentos e importações;</li>
+<li>restrição do acesso às funções por permissões solicitadas no momento necessário.</li>
+</ul>
+<p>Nenhum sistema é totalmente imune a falhas, perda do aparelho, acesso indevido à conta, malware ou problemas de terceiros. O usuário deve proteger o dispositivo, a Conta Google, o e-mail e os arquivos exportados.</p>
+<h2>18. Crianças e adolescentes</h2>
+<p>O Livfolio é destinado ao público geral e não foi desenvolvido nem divulgado especificamente para crianças.</p>
+<p>O aplicativo não exige uma conta própria do Livfolio, não apresenta publicidade e não cria perfis comportamentais para anúncios.</p>
+<p>Nos Estados Unidos, o Livfolio não é direcionado a crianças menores de 13 anos para fornecimento independente de informações pessoais.</p>
+<p>No Brasil, crianças e adolescentes devem utilizar o aplicativo com acompanhamento dos pais ou responsáveis, quando aplicável. O tratamento de dados de menores deve observar seu melhor interesse e as exigências legais pertinentes.</p>
+<p>Caso um pai, mãe ou responsável acredite que uma criança forneceu informações pessoais de forma inadequada, poderá entrar em contato pelo e-mail <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a>.</p>
+<h2>19. Direitos do usuário</h2>
+<p>Dependendo da legislação aplicável, o usuário poderá solicitar:</p>
+<ul>
+<li>confirmação da existência de tratamento;</li>
+<li>acesso às informações;</li>
+<li>correção de informações incompletas ou incorretas;</li>
+<li>informações sobre finalidades e compartilhamentos;</li>
+<li>exclusão, bloqueio ou anonimização quando aplicável;</li>
+<li>portabilidade, quando tecnicamente e legalmente aplicável;</li>
+<li>revogação de consentimento;</li>
+<li>oposição a determinados tratamentos;</li>
+<li>revisão e resposta a uma solicitação de privacidade.</li>
+</ul>
+<p>Grande parte dos dados pode ser consultada, corrigida ou excluída diretamente no aplicativo.</p>
+<p>Solicitações relacionadas ao desenvolvedor podem ser enviadas para <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a>. Poderemos pedir informações razoáveis para confirmar a identidade e evitar acesso ou exclusão indevida.</p>
+<p>Dados controlados diretamente por terceiros, como Google, provedor de e-mail ou aplicativo de compartilhamento, também devem ser gerenciados pelos canais disponibilizados por esses fornecedores.</p>
+<h2>20. Ausência de publicidade, venda e decisões automatizadas</h2>
+<p>O Livfolio:</p>
+<ul>
+<li>não exibe anúncios;</li>
+<li>não vende dados pessoais;</li>
+<li>não utiliza identificador de publicidade para segmentação;</li>
+<li>não cria perfil de publicidade comportamental;</li>
+<li>não toma decisões com efeitos legais ou equivalentes com base em processamento automatizado.</li>
+</ul>
+<p>Sugestões, estatísticas, roleta e recomendações de leitura são recursos de organização e entretenimento baseados nos dados locais da biblioteca.</p>
+<h2>21. Alterações nesta política</h2>
+<p>Esta política poderá ser atualizada para refletir:</p>
+<ul>
+<li>novos recursos;</li>
+<li>alterações técnicas;</li>
+<li>novos fornecedores;</li>
+<li>mudanças legais ou regulatórias;</li>
+<li>expansão para outros países;</li>
+<li>novas formas de assinatura ou armazenamento.</li>
+</ul>
+<p>Quando a alteração for relevante, a versão atualizada será disponibilizada no aplicativo e na página pública da Política de Privacidade. A data no início do documento será atualizada.</p>
+<h2>22. Contato</h2>
+<p>Dúvidas, solicitações de privacidade, sugestões ou relatos de problema podem ser enviados para:</p>
+<p class="metadata"><strong>Livfolio</strong></p>
+<p><strong>Responsável:</strong> Lucas Lessa</p>
+<p><strong>E-mail:</strong> <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a></p>
+      </article>
+
+      <article id="policy-en" lang="en-US" hidden>
+<h1>Livfolio Privacy Policy</h1>
+<p class="metadata"><strong>Last updated: August 1, 2026</strong></p>
+<p>This Privacy Policy explains how the <strong>Livfolio</strong> application handles information when you organize your library, track your reading, use optional backup features, search for books, share content, or contact support.</p>
+<p>Livfolio is developed and maintained by <strong>Lucas Lessa</strong>, under the developer name <strong>Livfolio</strong>.</p>
+<p><strong>Privacy and support contact:</strong> <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a></p>
+<h2>1. Scope of this Policy</h2>
+<p>This policy applies to the Livfolio Android application and related features made available by the developer.</p>
+<p>Livfolio will initially be released in Brazil and the United States. The application may later become available in other territories after the applicable legal, technical, currency, and support requirements have been assessed.</p>
+<h2>2. Overview of How Data Is Handled</h2>
+<p>Livfolio is designed to work primarily on the user’s device:</p>
+<ul>
+<li>your library and preferences are normally stored on your own device;</li>
+<li>Livfolio does not require you to create a separate Livfolio account;</li>
+<li>Livfolio does not display advertising;</li>
+<li>Livfolio does not use its own behavioral analytics or advertising tracking tools;</li>
+<li>Livfolio does not sell personal information;</li>
+<li>no content is published automatically.</li>
+</ul>
+<p>Certain information may leave the device only when you use specific features, such as book search, external cover images, Google Drive, exports, sharing, support, or a Premium subscription.</p>
+<h2>3. Information Stored Locally</h2>
+<p>Livfolio may store on your device the information that you enter or generate while using the application, including the categories below.</p>
+<h3>3.1. Library and Books</h3>
+<ul>
+<li>title, author, publisher, publication year, ISBN, and page count;</li>
+<li>book format, such as physical book, e-book, or audiobook;</li>
+<li>narrator and audiobook duration;</li>
+<li>genres, categories, series, volumes, and shelves;</li>
+<li>cover image obtained from the internet, selected from the gallery, or photographed;</li>
+<li>favorites, priority, and other organizational settings;</li>
+<li>record creation and update dates.</li>
+</ul>
+<h3>3.2. Reading and Progress</h3>
+<ul>
+<li>reading status;</li>
+<li>current page or listening position;</li>
+<li>start and completion dates;</li>
+<li>progress history;</li>
+<li>ratings, notes, and reviews;</li>
+<li>whether you would read the book again;</li>
+<li>book, page, and audiobook goals;</li>
+<li>activity calendar and reading streaks, when available.</li>
+</ul>
+<h3>3.3. Reading Journal</h3>
+<ul>
+<li>quotes;</li>
+<li>notes;</li>
+<li>summaries;</li>
+<li>spoilers;</li>
+<li>comments;</li>
+<li>related page, chapter, and date;</li>
+<li>private-entry indicator.</li>
+</ul>
+<p>The <strong>“Private”</strong> label is an organizational option and helps prevent automatic inclusion in certain sharing features. It <strong>does not mean that the entry is encrypted</strong> and does not create a password-protected area. Private entries remain stored on the device and may be included in complete backups.</p>
+<h3>3.4. Loans</h3>
+<ul>
+<li>whether a book was lent to someone or borrowed from someone;</li>
+<li>the name of the related person;</li>
+<li>lending, due, and return dates;</li>
+<li>notes and loan history.</li>
+</ul>
+<h3>3.5. Acquisition and Collection Values</h3>
+<ul>
+<li>acquisition method, place, and date;</li>
+<li>related person or institution;</li>
+<li>acquisition notes;</li>
+<li>purchase price and currency;</li>
+<li>estimated value and currency;</li>
+<li>price references requested by the user.</li>
+</ul>
+<p>These values are personal collection records. Livfolio does not provide financial advice, does not guarantee market value, and does not automatically convert currencies. BRL and USD values remain separate.</p>
+<h3>3.6. Wishlist</h3>
+<ul>
+<li>books you would like to acquire;</li>
+<li>priority;</li>
+<li>store or location;</li>
+<li>current price and target price;</li>
+<li>notes;</li>
+<li>cover image and other entered metadata.</li>
+</ul>
+<h3>3.7. Profile and Preferences</h3>
+<ul>
+<li>profile name;</li>
+<li>profile photo or initials;</li>
+<li>language;</li>
+<li>default currency associated with the selected language;</li>
+<li>theme, appearance, colors, and display preferences;</li>
+<li>backup preferences;</li>
+<li>Premium feature status;</li>
+<li>internal settings required for the application to operate.</li>
+</ul>
+<h2>4. Camera, Photos, Media, and Files</h2>
+<p>Livfolio may request permissions only when you start a feature that requires them.</p>
+<h3>4.1. Camera</h3>
+<p>The camera may be used to:</p>
+<ul>
+<li>scan ISBN barcodes;</li>
+<li>photograph book covers;</li>
+<li>take a profile photo.</li>
+</ul>
+<p>Images and codes are processed according to the feature selected by the user. Livfolio does not use the camera in the background.</p>
+<h3>4.2. Gallery and Photos</h3>
+<p>When you select an image from the gallery, Livfolio receives access to the selected item so it can be used as a book cover or profile photo.</p>
+<h3>4.3. Files and Documents</h3>
+<p>When you import or export backups or CSV spreadsheets, Android allows you to manually choose the file or destination folder.</p>
+<p>Livfolio does not automatically inspect other documents on the device outside the item selected by the user.</p>
+<h2>5. Google Account and Google Drive</h2>
+<p>Google Drive is an optional feature associated with Livfolio Premium when available.</p>
+<h3>5.1. Google Account Data</h3>
+<p>When you connect a Google Account, Livfolio may access basic information made available through the authentication flow, such as:</p>
+<ul>
+<li>account identifier;</li>
+<li>name;</li>
+<li>email address;</li>
+<li>account photo;</li>
+<li>temporary authorization token.</li>
+</ul>
+<p>This information is used to identify the connected account, display the connection status, and authorize backup operations.</p>
+<p>Livfolio does not receive your Google Account password.</p>
+<h3>5.2. Drive Access Scope</h3>
+<p>Livfolio requests access to an application-specific data folder in Google Drive. This access does not grant Livfolio general permission to read the user’s personal documents, photos, or other files stored in Drive.</p>
+<p>The application data folder is a separate hidden area intended for files created by Livfolio itself.</p>
+<h3>5.3. Backup Contents</h3>
+<p>A complete backup may contain:</p>
+<ul>
+<li>the library and book metadata;</li>
+<li>local cover images and profile photos;</li>
+<li>reading progress and history;</li>
+<li>ratings and reviews;</li>
+<li>reading journal entries, including entries marked as private;</li>
+<li>loans;</li>
+<li>wishlist;</li>
+<li>series, shelves, and saved filters;</li>
+<li>goals;</li>
+<li>prices, collection values, and acquisition information;</li>
+<li>profile;</li>
+<li>language and appearance preferences;</li>
+<li>other settings required to restore the application.</li>
+</ul>
+<p>Before enabling or creating a backup, the user should understand that the file may contain personal information, names of other people, private notes, and financial values.</p>
+<h3>5.4. Backup Protection and Retention</h3>
+<p>Backups are transmitted to Google Drive through a secure connection and stored using Google’s infrastructure.</p>
+<p>Backup files are compressed, but Livfolio does not apply an additional password-based encryption layer of its own. Protecting the Google Account and device remains important.</p>
+<p>Livfolio may retain up to the five most recent automatic backup copies. Manual backups may remain in the account until they are deleted.</p>
+<p>Disconnecting the Google Account from Livfolio stops access and future backups, but it does not necessarily delete copies already stored. Deleting application data stored in Drive must be done using the tools provided through the Google Account or Google Drive.</p>
+<h2>6. Book Search and External Information</h2>
+<p>When you search for a book, scan an ISBN, or request a price reference, Livfolio may send the following information to catalog services:</p>
+<ul>
+<li>title;</li>
+<li>author;</li>
+<li>ISBN;</li>
+<li>preferred language;</li>
+<li>terms needed to find a cover or edition.</li>
+</ul>
+<p>Livfolio uses or may use:</p>
+<ul>
+<li>Google Books;</li>
+<li>Open Library;</li>
+<li>cover services related to the consulted catalogs.</li>
+</ul>
+<p>These services may receive normal technical connection information, such as IP address, date, time, device type, and request data, according to each provider’s own policies.</p>
+<p>Livfolio does not send the complete library, reading journal, loans, profile, or personal collection values as part of ordinary catalog searches.</p>
+<h2>7. External Covers and Images</h2>
+<p>A cover may remain linked to an image address on the internet.</p>
+<p>When the image is displayed, the device may connect directly to the server hosting the image. That server may receive normal technical connection information.</p>
+<p>Livfolio does not control the availability, privacy practices, or content of external image servers.</p>
+<h2>8. Sharing</h2>
+<p>Livfolio may create text or images for sharing only after an explicit action by the user.</p>
+<p>Depending on the options selected, shared content may include:</p>
+<ul>
+<li>title and author;</li>
+<li>format and status;</li>
+<li>reading progress;</li>
+<li>rating and review;</li>
+<li>estimated values;</li>
+<li>wishlist prices;</li>
+<li>stores or locations;</li>
+<li>library statistics and totals.</li>
+</ul>
+<p>The application opens the Android sharing menu so you can choose the application and recipient.</p>
+<p>Nothing is published automatically. After content is delivered to the application or recipient selected by the user, its handling also depends on that third party’s practices.</p>
+<h2>9. Importing, Exporting, and Local Backups</h2>
+<p>Livfolio allows the user to import or export files.</p>
+<p>These files may contain personal data, notes, names of other people, reading history, and financial values.</p>
+<p>The person exporting a file is responsible for:</p>
+<ul>
+<li>selecting a secure location;</li>
+<li>protecting the file;</li>
+<li>checking the recipient before sharing;</li>
+<li>deleting unnecessary copies.</li>
+</ul>
+<p>Cover images stored only in private local paths are not included as local path addresses in CSV spreadsheets. Complete backups may include image files to support restoration.</p>
+<h2>10. Premium Subscriptions and Google Play</h2>
+<p>When Premium subscriptions become available, purchases will be processed through Google Play’s billing system.</p>
+<p>Google may handle payment, account, transaction, tax, fraud-prevention, and subscription information according to its own policies.</p>
+<p>Livfolio may receive information required to unlock and maintain Premium benefits, such as:</p>
+<ul>
+<li>the purchased product or plan;</li>
+<li>purchase status;</li>
+<li>subscription period and status;</li>
+<li>purchase identifier or token;</li>
+<li>information required to restore the subscription.</li>
+</ul>
+<p>Livfolio does not receive the full card number used through Google Play.</p>
+<p>Prices, currency, renewal, cancellation, trial period, and other conditions will be displayed by Google Play or in the purchase flow before confirmation.</p>
+<p>This section must be reviewed if Livfolio begins using another technical provider to manage subscriptions.</p>
+<h2>11. Contacting Support</h2>
+<p>When you send a message to support, we may receive:</p>
+<ul>
+<li>email address;</li>
+<li>name provided by the sender;</li>
+<li>message subject and content;</li>
+<li>attachments voluntarily submitted;</li>
+<li>technical information included by the user.</li>
+</ul>
+<p>This information is used to answer questions, receive suggestions, investigate problems, and provide support.</p>
+<p>Livfolio does not automatically attach your library, reading journal, profile, backup, or collection values to support messages.</p>
+<p>Please avoid sending unnecessary information or personal information about other people.</p>
+<h2>12. Purposes of Processing</h2>
+<p>Information is handled to:</p>
+<ul>
+<li>provide features requested by the user;</li>
+<li>store and organize the library;</li>
+<li>track reading, progress, goals, and statistics;</li>
+<li>restore information through backups;</li>
+<li>search for books, covers, and references;</li>
+<li>generate files and content requested by the user;</li>
+<li>enable and restore Premium features;</li>
+<li>respond to support requests;</li>
+<li>prevent errors, fraud, and misuse;</li>
+<li>comply with applicable legal and regulatory obligations;</li>
+<li>protect the rights of users and the developer.</li>
+</ul>
+<h2>13. Legal Bases</h2>
+<p>When Brazilian law applies, processing may rely, depending on the circumstances, on:</p>
+<ul>
+<li>performance of features and services requested by the user;</li>
+<li>consent for optional permissions and integrations;</li>
+<li>compliance with a legal or regulatory obligation;</li>
+<li>exercise of legal rights;</li>
+<li>legitimate interests limited to security, fraud prevention, and proper operation, while respecting the user’s rights and reasonable expectations.</li>
+</ul>
+<p>You may refuse optional permissions. In that case, only the feature that depends on the permission may become unavailable.</p>
+<h2>14. Sharing with Third Parties</h2>
+<p>Livfolio does not sell personal information.</p>
+<p>Information may be made available to the following third parties only when necessary for the feature being used:</p>
+<ul>
+<li>Google, for authentication, Google Drive, Google Books, Google Play, and billing;</li>
+<li>Open Library and related services, for book and cover searches;</li>
+<li>the server hosting an external image;</li>
+<li>the application selected by the user through the sharing menu;</li>
+<li>the file or storage provider selected during import or export;</li>
+<li>the email provider used by the user and by support;</li>
+<li>public authorities, when required by a valid legal obligation.</li>
+</ul>
+<p>Each third party handles information under its own terms and policies.</p>
+<h2>15. International Data Transfers</h2>
+<p>Google, Open Library, image servers, email providers, and other services selected by the user may process information in countries other than the country where the user is located.</p>
+<p>Where applicable, processing will follow the mechanisms and safeguards required by data protection law.</p>
+<h2>16. Retention and Deletion</h2>
+<h3>16.1. Local Data</h3>
+<p>Local data remains on the device until:</p>
+<ul>
+<li>the record is deleted by the user;</li>
+<li>the application’s data is cleared;</li>
+<li>the application is uninstalled;</li>
+<li>storage is removed by the system or by the user.</li>
+</ul>
+<p>Uninstalling the application or clearing its data may erase information that has not been exported or included in a backup.</p>
+<h3>16.2. Exported Files</h3>
+<p>Exported files remain in the location selected by the user until they are manually deleted or removed by the storage service being used.</p>
+<h3>16.3. Google Drive</h3>
+<p>Backups stored in Google Drive remain subject to Google Account settings, deletion by the user, and Google’s retention rules.</p>
+<p>Disconnecting the account from Livfolio does not automatically erase all previously stored copies.</p>
+<h3>16.4. Support</h3>
+<p>Support messages may be retained for as long as necessary to respond, follow up on the request, prevent abuse, and comply with legal obligations. They may be deleted when they are no longer needed, except where retention is permitted or required by law.</p>
+<h3>16.5. Purchases</h3>
+<p>Information related to purchases and subscriptions may be retained by Google and, when necessary, by the developer for operation, security, fraud prevention, accounting, and compliance with applicable law.</p>
+<h2>17. Security</h2>
+<p>Livfolio uses measures appropriate to the nature of the application, including:</p>
+<ul>
+<li>storing application files in areas intended for the app’s own data;</li>
+<li>using HTTPS connections for compatible external services;</li>
+<li>limiting Google Drive access to the application-specific folder;</li>
+<li>validating files, paths, types, and sizes during restoration operations;</li>
+<li>cleaning temporary files used for sharing and imports;</li>
+<li>limiting access to features through permissions requested when needed.</li>
+</ul>
+<p>No system is completely immune to failures, device loss, unauthorized account access, malware, or third-party problems. Users should protect their device, Google Account, email account, and exported files.</p>
+<h2>18. Children and Teenagers</h2>
+<p>Livfolio is intended for a general audience and was not developed or marketed specifically for children.</p>
+<p>The application does not require a separate Livfolio account, does not display advertising, and does not create behavioral profiles for advertising.</p>
+<p>In the United States, Livfolio is not directed to children under 13 for the independent submission of personal information.</p>
+<p>In Brazil, children and teenagers should use the application under the supervision of a parent or legal guardian where appropriate. Processing involving minors must respect their best interests and applicable legal requirements.</p>
+<p>If a parent or legal guardian believes that a child has provided personal information inappropriately, they may contact <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a>.</p>
+<h2>19. User Rights</h2>
+<p>Depending on applicable law, users may request:</p>
+<ul>
+<li>confirmation that processing takes place;</li>
+<li>access to information;</li>
+<li>correction of incomplete or inaccurate information;</li>
+<li>information about purposes and disclosures;</li>
+<li>deletion, blocking, or anonymization where applicable;</li>
+<li>portability where technically and legally applicable;</li>
+<li>withdrawal of consent;</li>
+<li>objection to certain processing;</li>
+<li>review and response to a privacy request.</li>
+</ul>
+<p>Most information can be viewed, corrected, or deleted directly in the application.</p>
+<p>Requests concerning the developer may be sent to <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a>. We may request reasonable information to verify identity and prevent unauthorized access or deletion.</p>
+<p>Information controlled directly by third parties, such as Google, an email provider, or a sharing application, must also be managed through the tools offered by those providers.</p>
+<h2>20. No Advertising, Sale, or Automated Decision-Making</h2>
+<p>Livfolio:</p>
+<ul>
+<li>does not display advertisements;</li>
+<li>does not sell personal information;</li>
+<li>does not use an advertising identifier for targeting;</li>
+<li>does not create behavioral advertising profiles;</li>
+<li>does not make decisions with legal or similarly significant effects based on automated processing.</li>
+</ul>
+<p>Suggestions, statistics, the reading roulette, and reading recommendations are organizational and entertainment features based on local library data.</p>
+<h2>21. Changes to This Policy</h2>
+<p>This policy may be updated to reflect:</p>
+<ul>
+<li>new features;</li>
+<li>technical changes;</li>
+<li>new providers;</li>
+<li>legal or regulatory changes;</li>
+<li>expansion into other countries;</li>
+<li>new subscription or storage methods.</li>
+</ul>
+<p>When a change is significant, the updated version will be made available in the application and on the public Privacy Policy page. The date at the beginning of this document will be updated.</p>
+<h2>22. Contact</h2>
+<p>Questions, privacy requests, suggestions, or problem reports may be sent to:</p>
+<p class="metadata"><strong>Livfolio</strong></p>
+<p><strong>Responsible person:</strong> Lucas Lessa</p>
+<p><strong>Email:</strong> <a href="mailto:suporte.livfolio@gmail.com">suporte.livfolio@gmail.com</a></p>
+      </article>
+    </section>
+
+    <footer>
+      Livfolio · suporte.livfolio@gmail.com
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      const texts = {
+        "pt-BR": {
+          title: "Livfolio — Política de Privacidade",
+          heroTitle: "Política de Privacidade",
+          heroDescription:
+            "Saiba como o Livfolio trata dados, permissões, backups e serviços externos."
+        },
+        "en-US": {
+          title: "Livfolio — Privacy Policy",
+          heroTitle: "Privacy Policy",
+          heroDescription:
+            "Learn how Livfolio handles data, permissions, backups, and external services."
+        }
+      };
+
+      const ptArticle = document.getElementById("policy-pt");
+      const enArticle = document.getElementById("policy-en");
+      const ptButton = document.getElementById("button-pt");
+      const enButton = document.getElementById("button-en");
+      const heroTitle = document.getElementById("hero-title");
+      const heroDescription = document.getElementById("hero-description");
+
+      function applyLanguage(language, updateHash = true) {
+        const normalized = language === "en-US" ? "en-US" : "pt-BR";
+        const isEnglish = normalized === "en-US";
+
+        document.documentElement.lang = normalized;
+        document.title = texts[normalized].title;
+        heroTitle.textContent = texts[normalized].heroTitle;
+        heroDescription.textContent = texts[normalized].heroDescription;
+
+        ptArticle.hidden = isEnglish;
+        enArticle.hidden = !isEnglish;
+
+        ptButton.setAttribute("aria-selected", String(!isEnglish));
+        enButton.setAttribute("aria-selected", String(isEnglish));
+
+        if (updateHash) {
+          history.replaceState(
+            null,
+            "",
+            isEnglish ? "#en" : "#pt"
+          );
+        }
+      }
+
+      ptButton.addEventListener("click", () => applyLanguage("pt-BR"));
+      enButton.addEventListener("click", () => applyLanguage("en-US"));
+
+      const initialLanguage =
+        location.hash.toLowerCase() === "#en"
+          ? "en-US"
+          : location.hash.toLowerCase() === "#pt"
+            ? "pt-BR"
+            : navigator.language.toLowerCase().startsWith("en")
+              ? "en-US"
+              : "pt-BR";
+
+      applyLanguage(initialLanguage, false);
+    })();
+  </script>
+</body>
+</html>
